@@ -2,7 +2,7 @@
   "meta": {
     "cycle": 2026,
     "electionDate": "2026-11-03",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-11-29",
     "experimental": true,
     "houseBaselineNationalMargin": -2.782,
     "senatePollCoverage": {
@@ -311,10 +311,10 @@
       }
     },
     "houseCandidateCoverage": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "districts": 435,
-      "finalizedDemocratic": 397,
-      "finalizedRepublican": 388,
+      "finalizedDemocratic": 412,
+      "finalizedRepublican": 411,
       "openSeats": 12
     },
     "sources": [
@@ -398,14 +398,14 @@
       }
     ],
     "senatePollRefresh": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "provider": "PollingSource",
       "reviewed": 0,
       "added": 0,
       "skippedCandidateMismatch": 0
     },
     "pollRefresh": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "provider": "VoteHub",
       "added": 73,
       "needsReview": [
@@ -432,11 +432,6 @@
         {
           "id": "us-202dcc0d4b0ded",
           "subject": "2026 WI-01",
-          "reason": "Candidate matchup needs review"
-        },
-        {
-          "id": "us-202emefa6f3e99",
-          "subject": "2026 NY-17",
           "reason": "Candidate matchup needs review"
         },
         {
@@ -551,14 +546,14 @@
       ]
     },
     "housePollCoverage": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "provider": "PollingSource, VoteHub, and Decision Labs",
-      "polls": 157,
+      "polls": 156,
       "districts": 78
     },
     "decisionLabsPollRefresh": {
-      "checkedAt": "2026-11-28",
-      "generatedAt": "2026-11-28T20:15:31.813Z",
+      "checkedAt": "2026-11-29",
+      "generatedAt": "2026-11-29T07:40:58.739Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
@@ -3474,22 +3469,6 @@
     {
       "id": "unh",
       "name": "UNH",
-      "historicalPolls": 0,
-      "historicalSourceName": null,
-      "historicalError": null,
-      "transparencyScore": 0.8,
-      "meanRevertedBias": null,
-      "bias": null,
-      "houseEffect": null,
-      "predictivePlusMinus": null,
-      "racesCalledCorrectly": null,
-      "manualGrade": null,
-      "manualGradeNotes": null,
-      "modelRoomExcluded": false
-    },
-    {
-      "id": "usc-dornsife",
-      "name": "USC/Dornsife",
       "historicalPolls": 0,
       "historicalSourceName": null,
       "historicalError": null,
@@ -19382,27 +19361,6 @@
       "sourceType": "public_aggregator",
       "notes": "PollingSource table date; Matthew Dunlap (D) / Paul LePage (R)",
       "modelEligible": true
-    },
-    {
-      "id": "pollingsource-ca-01-2026-10-28-usc-dornsife",
-      "raceId": "CA-01",
-      "pollsterId": "usc-dornsife",
-      "pollster": "USC/Dornsife",
-      "sponsor": null,
-      "partisanSponsor": null,
-      "startDate": "2026-10-28",
-      "endDate": "2026-10-28",
-      "population": "LV",
-      "sampleSize": 444,
-      "demPct": 56.0,
-      "repPct": 41.0,
-      "margin": 15.0,
-      "sourceUrl": "https://pollingsource.com/house/polls",
-      "sourceLabel": "PollingSource public House poll ledger",
-      "methodologyUrl": "https://pollingsource.com/methodology",
-      "sourceType": "public_aggregator",
-      "notes": "PollingSource table date; Mike McGuire (D) / James Gallagher (R)",
-      "modelEligible": true
     }
   ],
   "houseRaces": [
@@ -21872,13 +21830,15 @@
       "openSeat": false,
       "candidates": {
         "D": "Joe Courtney",
-        "R": "No Republican candidate listed"
+        "R": "George Austin"
       },
       "candidateOptions": {
         "D": [
           "Joe Courtney"
         ],
-        "R": []
+        "R": [
+          "George Austin"
+        ]
       }
     },
     {
@@ -21955,15 +21915,17 @@
       "incumbentName": "Jahana Hayes",
       "incumbentCurrentParty": "D",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
+        "D": "Jahana Hayes",
         "R": "Chris Shea"
       },
       "candidateOptions": {
-        "D": [],
+        "D": [
+          "Jahana Hayes"
+        ],
         "R": [
           "Chris Shea"
         ]
@@ -27108,16 +27070,20 @@
       "incumbentName": "Nick LaLota",
       "incumbentCurrentParty": "R",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Chris Gallant",
+        "R": "Nick LaLota"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Chris Gallant"
+        ],
+        "R": [
+          "Nick LaLota"
+        ]
       }
     },
     {
@@ -27134,16 +27100,20 @@
       "incumbentName": "Andrew Garbarino",
       "incumbentCurrentParty": "R",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Patrick Halpin",
+        "R": "Andrew Garbarino"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Patrick Halpin"
+        ],
+        "R": [
+          "Andrew Garbarino"
+        ]
       }
     },
     {
@@ -27165,13 +27135,15 @@
       "openSeat": false,
       "candidates": {
         "D": "Tom Suozzi",
-        "R": "No Republican candidate listed"
+        "R": "Mike LiPetri"
       },
       "candidateOptions": {
         "D": [
           "Tom Suozzi"
         ],
-        "R": []
+        "R": [
+          "Mike LiPetri"
+        ]
       }
     },
     {
@@ -27193,13 +27165,15 @@
       "openSeat": false,
       "candidates": {
         "D": "Laura Gillen",
-        "R": "No Republican candidate listed"
+        "R": "Jeanine Driscoll"
       },
       "candidateOptions": {
         "D": [
           "Laura Gillen"
         ],
-        "R": []
+        "R": [
+          "Jeanine Driscoll"
+        ]
       }
     },
     {
@@ -27251,13 +27225,15 @@
       "openSeat": false,
       "candidates": {
         "D": "Grace Meng",
-        "R": "No Republican candidate listed"
+        "R": "Joseph Chou"
       },
       "candidateOptions": {
         "D": [
           "Grace Meng"
         ],
-        "R": []
+        "R": [
+          "Joseph Chou"
+        ]
       }
     },
     {
@@ -27278,12 +27254,16 @@
       "incumbencyEligible": false,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Claire Valdez",
+        "R": "Melvin Rivera"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Claire Valdez"
+        ],
+        "R": [
+          "Melvin Rivera"
+        ]
       }
     },
     {
@@ -27305,13 +27285,15 @@
       "openSeat": false,
       "candidates": {
         "D": "Hakeem Jeffries",
-        "R": "No Republican candidate listed"
+        "R": "Lewis Mizrahi"
       },
       "candidateOptions": {
         "D": [
           "Hakeem Jeffries"
         ],
-        "R": []
+        "R": [
+          "Lewis Mizrahi"
+        ]
       }
     },
     {
@@ -27333,13 +27315,15 @@
       "openSeat": false,
       "candidates": {
         "D": "Yvette Clarke",
-        "R": "No Republican candidate listed"
+        "R": "Joel Azumah"
       },
       "candidateOptions": {
         "D": [
           "Yvette Clarke"
         ],
-        "R": []
+        "R": [
+          "Joel Azumah"
+        ]
       }
     },
     {
@@ -27360,12 +27344,16 @@
       "incumbencyEligible": false,
       "openSeat": true,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Brad Lander",
+        "R": "Jennifer Moore"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Brad Lander"
+        ],
+        "R": [
+          "Jennifer Moore"
+        ]
       }
     },
     {
@@ -27382,18 +27370,20 @@
       "incumbentName": "Nicole Malliotakis",
       "incumbentCurrentParty": "R",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
         "D": "Michael DeCillis",
-        "R": "No Republican candidate listed"
+        "R": "Nicole Malliotakis"
       },
       "candidateOptions": {
         "D": [
           "Michael DeCillis"
         ],
-        "R": []
+        "R": [
+          "Nicole Malliotakis"
+        ]
       }
     },
     {
@@ -27415,13 +27405,15 @@
       "openSeat": false,
       "candidates": {
         "D": "Micah Lasher",
-        "R": "No Republican candidate listed"
+        "R": "Caroline Shinkle"
       },
       "candidateOptions": {
         "D": [
           "Micah Lasher"
         ],
-        "R": []
+        "R": [
+          "Caroline Shinkle"
+        ]
       }
     },
     {
@@ -27442,12 +27434,16 @@
       "incumbencyEligible": false,
       "openSeat": true,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Darializa Avila Chevalier",
+        "R": "Jomo Williams"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Darializa Avila Chevalier"
+        ],
+        "R": [
+          "Jomo Williams"
+        ]
       }
     },
     {
@@ -27464,16 +27460,20 @@
       "incumbentName": "Alexandria Ocasio-Cortez",
       "incumbentCurrentParty": "D",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Alexandria Ocasio-Cortez",
+        "R": "Diamant Hysenaj"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Alexandria Ocasio-Cortez"
+        ],
+        "R": [
+          "Diamant Hysenaj"
+        ]
       }
     },
     {
@@ -27550,16 +27550,20 @@
       "incumbentName": "Mike Lawler",
       "incumbentCurrentParty": "R",
       "incumbentStatus": "Incumbent lost re-election. Democratic gain.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Cait Conley",
+        "R": "Mike Lawler"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Cait Conley"
+        ],
+        "R": [
+          "Mike Lawler"
+        ]
       }
     },
     {
@@ -27576,16 +27580,20 @@
       "incumbentName": "Pat Ryan",
       "incumbentCurrentParty": "D",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Pat Ryan",
+        "R": "Jacqueline Auringer"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Pat Ryan"
+        ],
+        "R": [
+          "Jacqueline Auringer"
+        ]
       }
     },
     {
@@ -27602,16 +27610,20 @@
       "incumbentName": "Josh Riley",
       "incumbentCurrentParty": "D",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Josh Riley",
+        "R": "Peter Oberacker"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Josh Riley"
+        ],
+        "R": [
+          "Peter Oberacker"
+        ]
       }
     },
     {
@@ -27628,16 +27640,20 @@
       "incumbentName": "Paul Tonko",
       "incumbentCurrentParty": "D",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Paul Tonko",
+        "R": "Ralph Ambrosio"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Paul Tonko"
+        ],
+        "R": [
+          "Ralph Ambrosio"
+        ]
       }
     },
     {
@@ -27684,16 +27700,20 @@
       "incumbentName": "John Mannion",
       "incumbentCurrentParty": "D",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "John Mannion",
+        "R": "Kailee Buller"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "John Mannion"
+        ],
+        "R": [
+          "Kailee Buller"
+        ]
       }
     },
     {
@@ -27710,16 +27730,20 @@
       "incumbentName": "Nick Langworthy",
       "incumbentCurrentParty": "R",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Aaron Gies",
+        "R": "Nick Langworthy"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Aaron Gies"
+        ],
+        "R": [
+          "Nick Langworthy"
+        ]
       }
     },
     {
@@ -27736,16 +27760,20 @@
       "incumbentName": "Claudia Tenney",
       "incumbentCurrentParty": "R",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Alissa Ellman",
+        "R": "Claudia Tenney"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Alissa Ellman"
+        ],
+        "R": [
+          "Claudia Tenney"
+        ]
       }
     },
     {
@@ -27762,16 +27790,20 @@
       "incumbentName": "Joseph Morelle",
       "incumbentCurrentParty": "D",
       "incumbentStatus": "Incumbent re-elected.",
-      "incumbentRunning": false,
-      "incumbencyEligible": false,
+      "incumbentRunning": true,
+      "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "No Democratic candidate listed",
-        "R": "No Republican candidate listed"
+        "D": "Joseph Morelle",
+        "R": "Virginia McIntyre"
       },
       "candidateOptions": {
-        "D": [],
-        "R": []
+        "D": [
+          "Joseph Morelle"
+        ],
+        "R": [
+          "Virginia McIntyre"
+        ]
       }
     },
     {
@@ -27793,13 +27825,15 @@
       "openSeat": false,
       "candidates": {
         "D": "Tim Kennedy",
-        "R": "No Republican candidate listed"
+        "R": "Dennis Hannon"
       },
       "candidateOptions": {
         "D": [
           "Tim Kennedy"
         ],
-        "R": []
+        "R": [
+          "Dennis Hannon"
+        ]
       }
     },
     {
