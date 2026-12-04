@@ -2,7 +2,7 @@
   "meta": {
     "cycle": 2026,
     "electionDate": "2026-11-03",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "experimental": true,
     "houseBaselineNationalMargin": -2.782,
     "senatePollCoverage": {
@@ -311,7 +311,7 @@
       }
     },
     "houseCandidateCoverage": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "districts": 435,
       "finalizedDemocratic": 412,
       "finalizedRepublican": 411,
@@ -398,14 +398,14 @@
       }
     ],
     "senatePollRefresh": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "provider": "PollingSource",
       "reviewed": 0,
       "added": 0,
       "skippedCandidateMismatch": 0
     },
     "pollRefresh": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "provider": "VoteHub",
       "added": 73,
       "needsReview": [
@@ -546,14 +546,14 @@
       ]
     },
     "housePollCoverage": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "provider": "PollingSource, VoteHub, and Decision Labs",
       "polls": 187,
       "districts": 85
     },
     "decisionLabsPollRefresh": {
-      "checkedAt": "2026-12-03",
-      "generatedAt": "2026-12-03T07:46:51.115Z",
+      "checkedAt": "2026-12-04",
+      "generatedAt": "2026-12-04T06:17:35.843Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
@@ -26624,7 +26624,7 @@
       "repVotes2024": 220929,
       "incumbentName": "Brad Finstad",
       "incumbentCurrentParty": "R",
-      "incumbentStatus": "Incumbent ran for re-election.",
+      "incumbentStatus": "Incumbent lost re-election. DFL gain.",
       "incumbentRunning": true,
       "incumbencyEligible": true,
       "openSeat": false,
@@ -29066,7 +29066,7 @@
       "repVotes2024": 245546,
       "incumbentName": "Chuck Edwards",
       "incumbentCurrentParty": "R",
-      "incumbentStatus": "Incumbent renominated but withdrew. [ 209 ] Democratic gain.",
+      "incumbentStatus": "Incumbent renominated but withdrew. [ 208 ] Democratic gain.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
