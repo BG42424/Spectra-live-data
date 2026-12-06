@@ -33755,6 +33755,37 @@
       ]
     },
     {
+      "playerId": "00-0038391",
+      "name": "Sean Clifford",
+      "team": "CIN",
+      "depthRank": 3,
+      "isStarter": false,
+      "projection": "QB3",
+      "epaElo": 1397.6,
+      "starts": 0,
+      "recentAdjustedEpaPerDropback": 2.139,
+      "lastStart": "2023-12-31",
+      "lastAppearance": "2023-12-31",
+      "status": "Provisional",
+      "teamBaselineEpaElo": 1548.6,
+      "preseasonTeamEpaElo": 1447.9,
+      "forecastEloChange": -166.1,
+      "initialization": {
+        "type": "draft",
+        "draftSeason": 2023,
+        "draftPick": 149,
+        "initializationSeason": 2023,
+        "historicalDraftValue": 45.8,
+        "historicalLeagueQbAverage": 149.9,
+        "initialEpaElo": 1395.9
+      },
+      "offseasonRegressions": [],
+      "healthyBenchWeeks": 59,
+      "healthyBenchAdjustments": [],
+      "injuryWeeksExcluded": 0,
+      "benchInjuryExclusions": []
+    },
+    {
       "playerId": "00-0040206",
       "name": "Riley Leonard",
       "team": "IND",
@@ -77041,6 +77072,44 @@
           "benchDecayBudgetElo": 9.6,
           "maxDecayFraction": 0.5,
           "source": "dated depth-chart snapshot"
+        }
+      ]
+    },
+    "00-0038391": {
+      "name": "Sean Clifford",
+      "currentTeam": "CIN",
+      "currentEpaElo": 1397.6,
+      "initialization": {
+        "type": "draft",
+        "draftSeason": 2023,
+        "draftPick": 149,
+        "initializationSeason": 2023,
+        "historicalDraftValue": 45.8,
+        "historicalLeagueQbAverage": 149.9,
+        "initialEpaElo": 1395.9
+      },
+      "offseasonRegressions": [],
+      "healthyBenchAdjustments": [],
+      "injuryWeeksExcluded": 0,
+      "benchInjuryExclusions": [],
+      "points": [
+        {
+          "date": "2023-12-31",
+          "season": 2023,
+          "week": 17,
+          "stage": "Week 17",
+          "type": "game",
+          "appearance": "relief",
+          "gameId": "2023_17_GB_MIN",
+          "team": "GB",
+          "opponent": "MIN",
+          "qbElo": 1397.6,
+          "epaPerDropback": 2.144,
+          "expectedVsOpponent": 0.005,
+          "adjustedEpaPerDropback": 2.139,
+          "dropbacks": 1,
+          "performanceElo": 1900.0,
+          "updateRate": 0.0033
         }
       ]
     },
