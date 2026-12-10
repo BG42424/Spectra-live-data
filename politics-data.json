@@ -2,7 +2,7 @@
   "meta": {
     "cycle": 2026,
     "electionDate": "2026-11-03",
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-10",
     "experimental": true,
     "houseBaselineNationalMargin": -2.782,
     "senatePollCoverage": {
@@ -311,7 +311,7 @@
       }
     },
     "houseCandidateCoverage": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "districts": 435,
       "finalizedDemocratic": 412,
       "finalizedRepublican": 411,
@@ -398,14 +398,14 @@
       }
     ],
     "senatePollRefresh": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "provider": "PollingSource",
       "reviewed": 0,
       "added": 0,
       "skippedCandidateMismatch": 0
     },
     "pollRefresh": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "provider": "VoteHub",
       "added": 73,
       "needsReview": [
@@ -546,14 +546,14 @@
       ]
     },
     "housePollCoverage": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "provider": "PollingSource, VoteHub, and Decision Labs",
       "polls": 187,
       "districts": 85
     },
     "decisionLabsPollRefresh": {
-      "checkedAt": "2026-12-09",
-      "generatedAt": "2026-12-09T11:40:15.805Z",
+      "checkedAt": "2026-12-10",
+      "generatedAt": "2026-12-10T03:19:14.612Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
@@ -24089,7 +24089,7 @@
       "repVotes2024": 100730,
       "incumbentName": "Everton Blair",
       "incumbentCurrentParty": "D",
-      "incumbentStatus": "Incumbent lost nomination. Democratic hold.",
+      "incumbentStatus": "Blair lost the nomination of the next term: Later elected to served the remaining term. Democratic hold.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
@@ -29066,7 +29066,7 @@
       "repVotes2024": 245546,
       "incumbentName": "Chuck Edwards",
       "incumbentCurrentParty": "R",
-      "incumbentStatus": "Incumbent renominated but withdrew. [ 207 ] Democratic gain.",
+      "incumbentStatus": "Incumbent renominated but withdrew. [ 205 ] Democratic gain.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
