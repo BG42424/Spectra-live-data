@@ -2,7 +2,7 @@
   "meta": {
     "cycle": 2026,
     "electionDate": "2026-11-03",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "experimental": true,
     "houseBaselineNationalMargin": -2.782,
     "senatePollCoverage": {
@@ -311,7 +311,7 @@
       }
     },
     "houseCandidateCoverage": {
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "districts": 435,
       "finalizedDemocratic": 412,
       "finalizedRepublican": 411,
@@ -398,14 +398,14 @@
       }
     ],
     "senatePollRefresh": {
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "provider": "PollingSource",
       "reviewed": 0,
       "added": 0,
       "skippedCandidateMismatch": 0
     },
     "pollRefresh": {
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "provider": "VoteHub",
       "added": 73,
       "needsReview": [
@@ -546,14 +546,14 @@
       ]
     },
     "housePollCoverage": {
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "provider": "PollingSource, VoteHub, and Decision Labs",
       "polls": 187,
       "districts": 85
     },
     "decisionLabsPollRefresh": {
-      "checkedAt": "2026-12-10",
-      "generatedAt": "2026-12-10T23:04:28.247Z",
+      "checkedAt": "2026-12-11",
+      "generatedAt": "2026-12-11T15:22:16.227Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
@@ -24089,7 +24089,7 @@
       "repVotes2024": 100730,
       "incumbentName": "Everton Blair",
       "incumbentCurrentParty": "D",
-      "incumbentStatus": "Blair lost the nomination of the next term: Later elected to served the remaining term. Democratic hold.",
+      "incumbentStatus": "Incumbent finished expiring term, having already lost nomination to next term. Democratic hold.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
@@ -28291,12 +28291,12 @@
       "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "Michael DeCillis",
+        "D": "Mike DeCillis",
         "R": "Nicole Malliotakis"
       },
       "candidateOptions": {
         "D": [
-          "Michael DeCillis"
+          "Mike DeCillis"
         ],
         "R": [
           "Nicole Malliotakis"
@@ -28502,14 +28502,14 @@
       "openSeat": false,
       "candidates": {
         "D": "Pat Ryan",
-        "R": "Jacqueline Auringer"
+        "R": "Jackie Auringer"
       },
       "candidateOptions": {
         "D": [
           "Pat Ryan"
         ],
         "R": [
-          "Jacqueline Auringer"
+          "Jackie Auringer"
         ]
       }
     },
@@ -29066,7 +29066,7 @@
       "repVotes2024": 245546,
       "incumbentName": "Chuck Edwards",
       "incumbentCurrentParty": "R",
-      "incumbentStatus": "Incumbent renominated but withdrew. [ 205 ] Democratic gain.",
+      "incumbentStatus": "Incumbent renominated but withdrew. [ 204 ] Democratic gain.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
