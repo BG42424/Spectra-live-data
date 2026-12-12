@@ -2,7 +2,7 @@
   "meta": {
     "cycle": 2026,
     "electionDate": "2026-11-03",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "experimental": true,
     "houseBaselineNationalMargin": -2.782,
     "senatePollCoverage": {
@@ -311,9 +311,9 @@
       }
     },
     "houseCandidateCoverage": {
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "districts": 435,
-      "finalizedDemocratic": 412,
+      "finalizedDemocratic": 413,
       "finalizedRepublican": 411,
       "openSeats": 11
     },
@@ -398,14 +398,14 @@
       }
     ],
     "senatePollRefresh": {
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "provider": "PollingSource",
       "reviewed": 0,
       "added": 0,
       "skippedCandidateMismatch": 0
     },
     "pollRefresh": {
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "provider": "VoteHub",
       "added": 73,
       "needsReview": [
@@ -546,14 +546,14 @@
       ]
     },
     "housePollCoverage": {
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "provider": "PollingSource, VoteHub, and Decision Labs",
       "polls": 187,
       "districts": 85
     },
     "decisionLabsPollRefresh": {
-      "checkedAt": "2026-12-11",
-      "generatedAt": "2026-12-11T15:22:16.227Z",
+      "checkedAt": "2026-12-12",
+      "generatedAt": "2026-12-12T09:44:47.985Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
@@ -24089,7 +24089,7 @@
       "repVotes2024": 100730,
       "incumbentName": "Everton Blair",
       "incumbentCurrentParty": "D",
-      "incumbentStatus": "Incumbent finished expiring term, having already lost nomination to next term. Democratic hold.",
+      "incumbentStatus": "Incumbent was elected to fill the expiring term in a special election held after the regular primary, which he already lost to Clark. Democratic hold.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
@@ -25505,13 +25505,12 @@
       "incumbencyEligible": true,
       "openSeat": false,
       "candidates": {
-        "D": "Democratic nominee pending",
+        "D": "Troy Carter",
         "R": "Peter Williams"
       },
       "candidateOptions": {
         "D": [
-          "Troy Carter",
-          "Renada Collins"
+          "Troy Carter"
         ],
         "R": [
           "Peter Williams"
