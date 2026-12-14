@@ -2,7 +2,7 @@
   "meta": {
     "cycle": 2026,
     "electionDate": "2026-11-03",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-14",
     "experimental": true,
     "houseBaselineNationalMargin": -2.782,
     "senatePollCoverage": {
@@ -311,7 +311,7 @@
       }
     },
     "houseCandidateCoverage": {
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "districts": 435,
       "finalizedDemocratic": 413,
       "finalizedRepublican": 411,
@@ -398,14 +398,14 @@
       }
     ],
     "senatePollRefresh": {
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "provider": "PollingSource",
       "reviewed": 0,
       "added": 0,
       "skippedCandidateMismatch": 0
     },
     "pollRefresh": {
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "provider": "VoteHub",
       "added": 73,
       "needsReview": [
@@ -546,14 +546,14 @@
       ]
     },
     "housePollCoverage": {
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "provider": "PollingSource, VoteHub, and Decision Labs",
       "polls": 187,
       "districts": 85
     },
     "decisionLabsPollRefresh": {
-      "checkedAt": "2026-12-13",
-      "generatedAt": "2026-12-13T21:55:10.209Z",
+      "checkedAt": "2026-12-14",
+      "generatedAt": "2026-12-14T14:16:36.949Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
@@ -29064,7 +29064,7 @@
       "repVotes2024": 245546,
       "incumbentName": "Chuck Edwards",
       "incumbentCurrentParty": "R",
-      "incumbentStatus": "Incumbent renominated but withdrew. [ 203 ] Democratic gain.",
+      "incumbentStatus": "Incumbent renominated but withdrew. [ 202 ] Democratic gain.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
