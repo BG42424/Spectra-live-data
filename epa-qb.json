@@ -33025,9 +33025,9 @@
       "playerId": "00-0041561",
       "name": "Carson Beck",
       "team": "ARI",
-      "depthRank": 1,
-      "isStarter": true,
-      "projection": "Projected starter",
+      "depthRank": 2,
+      "isStarter": false,
+      "projection": "QB2",
       "epaElo": 1420.3,
       "starts": 0,
       "recentAdjustedEpaPerDropback": -0.582,
@@ -34397,9 +34397,9 @@
       "playerId": "00-0039577",
       "name": "Kedon Slovis",
       "team": "ARI",
-      "depthRank": 2,
-      "isStarter": false,
-      "projection": "QB2",
+      "depthRank": 1,
+      "isStarter": true,
+      "projection": "Projected starter",
       "epaElo": 1367.5,
       "starts": 1,
       "recentAdjustedEpaPerDropback": -0.115,
@@ -34898,75 +34898,6 @@
     }
   ],
   "history": {
-    "00-0041561": {
-      "name": "Carson Beck",
-      "currentTeam": "ARI",
-      "currentEpaElo": 1420.3,
-      "initialization": {
-        "type": "draft",
-        "draftSeason": 2026,
-        "draftPick": 65,
-        "initializationSeason": 2026,
-        "historicalDraftValue": 83.9,
-        "historicalLeagueQbAverage": 151.4,
-        "initialEpaElo": 1432.5
-      },
-      "offseasonRegressions": [],
-      "healthyBenchAdjustments": [],
-      "injuryWeeksExcluded": 5,
-      "benchInjuryExclusions": [
-        {
-          "season": 2026,
-          "week": 6,
-          "team": "ARI",
-          "reason": "Limited Participation in Practice"
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "team": "ARI",
-          "reason": "Questionable"
-        },
-        {
-          "season": 2026,
-          "week": 11,
-          "team": "ARI",
-          "reason": "Questionable"
-        },
-        {
-          "season": 2026,
-          "week": 12,
-          "team": "ARI",
-          "reason": "Out"
-        },
-        {
-          "season": 2026,
-          "week": 13,
-          "team": "ARI",
-          "reason": "Out"
-        }
-      ],
-      "points": [
-        {
-          "date": "2026-11-15",
-          "season": 2026,
-          "week": 10,
-          "stage": "Week 10",
-          "type": "game",
-          "appearance": "relief",
-          "gameId": "2026_10_LA_ARI",
-          "team": "ARI",
-          "opponent": "LAR",
-          "qbElo": 1420.3,
-          "epaPerDropback": -0.588,
-          "expectedVsOpponent": -0.007,
-          "adjustedEpaPerDropback": -0.582,
-          "dropbacks": 23,
-          "performanceElo": 1273.2,
-          "updateRate": 0.0767
-        }
-      ]
-    },
     "00-0039577": {
       "name": "Kedon Slovis",
       "currentTeam": "ARI",
@@ -35056,6 +34987,75 @@
           "dropbacks": 27,
           "performanceElo": 1466.9,
           "updateRate": 0.09
+        }
+      ]
+    },
+    "00-0041561": {
+      "name": "Carson Beck",
+      "currentTeam": "ARI",
+      "currentEpaElo": 1420.3,
+      "initialization": {
+        "type": "draft",
+        "draftSeason": 2026,
+        "draftPick": 65,
+        "initializationSeason": 2026,
+        "historicalDraftValue": 83.9,
+        "historicalLeagueQbAverage": 151.4,
+        "initialEpaElo": 1432.5
+      },
+      "offseasonRegressions": [],
+      "healthyBenchAdjustments": [],
+      "injuryWeeksExcluded": 5,
+      "benchInjuryExclusions": [
+        {
+          "season": 2026,
+          "week": 6,
+          "team": "ARI",
+          "reason": "Limited Participation in Practice"
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "team": "ARI",
+          "reason": "Questionable"
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "team": "ARI",
+          "reason": "Questionable"
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "team": "ARI",
+          "reason": "Out"
+        },
+        {
+          "season": 2026,
+          "week": 13,
+          "team": "ARI",
+          "reason": "Out"
+        }
+      ],
+      "points": [
+        {
+          "date": "2026-11-15",
+          "season": 2026,
+          "week": 10,
+          "stage": "Week 10",
+          "type": "game",
+          "appearance": "relief",
+          "gameId": "2026_10_LA_ARI",
+          "team": "ARI",
+          "opponent": "LAR",
+          "qbElo": 1420.3,
+          "epaPerDropback": -0.588,
+          "expectedVsOpponent": -0.007,
+          "adjustedEpaPerDropback": -0.582,
+          "dropbacks": 23,
+          "performanceElo": 1273.2,
+          "updateRate": 0.0767
         }
       ]
     },
