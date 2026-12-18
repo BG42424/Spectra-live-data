@@ -509,7 +509,7 @@
     },
     "decisionLabsPollRefresh": {
       "checkedAt": "2026-12-18",
-      "generatedAt": "2026-12-18T12:02:40.979Z",
+      "generatedAt": "2026-12-18T22:09:57.033Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
@@ -18971,7 +18971,7 @@
       "baselineMargin": -13.0,
       "demVotes2024": 160344,
       "repVotes2024": 208269,
-      "incumbentName": "Abraham Hamadeh",
+      "incumbentName": "Abe Hamadeh",
       "incumbentCurrentParty": "R",
       "incumbentStatus": "Incumbent re-elected.",
       "incumbentRunning": true,
@@ -18979,14 +18979,14 @@
       "openSeat": false,
       "candidates": {
         "D": "Bernadette Greene-Placentia",
-        "R": "Abraham Hamadeh"
+        "R": "Abe Hamadeh"
       },
       "candidateOptions": {
         "D": [
           "Bernadette Greene-Placentia"
         ],
         "R": [
-          "Abraham Hamadeh"
+          "Abe Hamadeh"
         ]
       }
     },
@@ -27295,7 +27295,7 @@
       "repVotes2024": 245546,
       "incumbentName": "Chuck Edwards",
       "incumbentCurrentParty": "R",
-      "incumbentStatus": "Incumbent renominated but withdrew. [ 202 ] Democratic gain.",
+      "incumbentStatus": "Incumbent renominated but withdrew. [ 146 ] Democratic gain.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
