@@ -152,7 +152,7 @@
       "2023": 392,
       "2024": 368,
       "2025": 399,
-      "2026": 329
+      "2026": 333
     }
   },
   "quarterbacks": [
@@ -17696,7 +17696,7 @@
         "initialEpaElo": 1339.3
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 121,
+      "healthyBenchWeeks": 122,
       "healthyBenchAdjustments": [
         {
           "date": "2019-09-08",
@@ -30076,7 +30076,7 @@
           "afterEpaElo": 1458.8
         }
       ],
-      "healthyBenchWeeks": 106,
+      "healthyBenchWeeks": 107,
       "healthyBenchAdjustments": [
         {
           "date": "2019-12-22",
@@ -30649,7 +30649,7 @@
           "afterEpaElo": 1481.0
         }
       ],
-      "healthyBenchWeeks": 116,
+      "healthyBenchWeeks": 117,
       "healthyBenchAdjustments": [
         {
           "date": "2016-11-20",
@@ -33109,7 +33109,7 @@
         "initialEpaElo": 1413.8
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 29,
+      "healthyBenchWeeks": 30,
       "healthyBenchAdjustments": [],
       "injuryWeeksExcluded": 0,
       "benchInjuryExclusions": []
@@ -34002,7 +34002,7 @@
         "initialEpaElo": 1378.2
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 52,
+      "healthyBenchWeeks": 53,
       "healthyBenchAdjustments": [],
       "injuryWeeksExcluded": 4,
       "benchInjuryExclusions": [
@@ -34058,7 +34058,7 @@
         "initialEpaElo": 1350.1
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 50,
+      "healthyBenchWeeks": 51,
       "healthyBenchAdjustments": [],
       "injuryWeeksExcluded": 2,
       "benchInjuryExclusions": [
@@ -34233,7 +34233,7 @@
         "initialEpaElo": 1381.2
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 13,
+      "healthyBenchWeeks": 14,
       "healthyBenchAdjustments": [],
       "injuryWeeksExcluded": 0,
       "benchInjuryExclusions": []
