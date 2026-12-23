@@ -509,7 +509,7 @@
     },
     "decisionLabsPollRefresh": {
       "checkedAt": "2026-12-23",
-      "generatedAt": "2026-12-23T14:03:16.019Z",
+      "generatedAt": "2026-12-23T23:13:01.376Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
@@ -27295,7 +27295,7 @@
       "repVotes2024": 245546,
       "incumbentName": "Chuck Edwards",
       "incumbentCurrentParty": "R",
-      "incumbentStatus": "Incumbent renominated but withdrew. [ 146 ] Democratic gain.",
+      "incumbentStatus": "Incumbent renominated but withdrew. [ 145 ] Democratic gain.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
