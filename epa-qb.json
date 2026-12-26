@@ -152,7 +152,7 @@
       "2023": 392,
       "2024": 368,
       "2025": 399,
-      "2026": 351
+      "2026": 357
     }
   },
   "quarterbacks": [
@@ -16274,7 +16274,7 @@
         "initialEpaElo": 1339.3
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 122,
+      "healthyBenchWeeks": 123,
       "healthyBenchAdjustments": [
         {
           "date": "2019-09-08",
@@ -20451,15 +20451,15 @@
       "depthRank": 2,
       "isStarter": false,
       "projection": "QB2",
-      "epaElo": 1449.4,
+      "epaElo": 1448.8,
       "starts": 64,
       "recentAdjustedEpaPerDropback": -0.068,
       "lastStart": "2026-12-20",
       "lastAppearance": "2026-12-20",
       "status": "Established",
       "teamBaselineEpaElo": 1554.4,
-      "preseasonTeamEpaElo": 1484.4,
-      "forecastEloChange": -115.5,
+      "preseasonTeamEpaElo": 1484.0,
+      "forecastEloChange": -116.1,
       "initialization": {
         "type": "draft",
         "draftSeason": 2011,
@@ -20516,7 +20516,7 @@
           "afterEpaElo": 1468.5
         }
       ],
-      "healthyBenchWeeks": 145,
+      "healthyBenchWeeks": 146,
       "healthyBenchAdjustments": [
         {
           "date": "2017-01-01",
@@ -22055,6 +22055,29 @@
           "startsSinceAnchor": 0,
           "decayFraction": 0.3869,
           "benchDecayAppliedElo": 9.5,
+          "benchDecayBudgetElo": 12.3,
+          "maxDecayFraction": 0.5,
+          "source": "dated depth-chart snapshot"
+        },
+        {
+          "date": "2026-12-25",
+          "season": 2026,
+          "week": 16,
+          "stage": "Week 16 \u00b7 Healthy backup",
+          "type": "bench",
+          "gameId": "2026_16_GB_CHI-backup-00-0028118",
+          "team": "GB",
+          "opponent": "CHI",
+          "qbElo": 1448.8,
+          "beforeEpaElo": 1449.4,
+          "anchorEpaElo": 1458.2,
+          "targetEpaElo": 1433.7,
+          "listedDepthRank": 2,
+          "rosterStatus": "ACT",
+          "healthyBenchWeeksInSpell": 13,
+          "startsSinceAnchor": 0,
+          "decayFraction": 0.4114,
+          "benchDecayAppliedElo": 10.1,
           "benchDecayBudgetElo": 12.3,
           "maxDecayFraction": 0.5,
           "source": "dated depth-chart snapshot"
@@ -30605,7 +30628,7 @@
           "afterEpaElo": 1458.8
         }
       ],
-      "healthyBenchWeeks": 107,
+      "healthyBenchWeeks": 108,
       "healthyBenchAdjustments": [
         {
           "date": "2019-12-22",
@@ -31178,7 +31201,7 @@
           "afterEpaElo": 1481.0
         }
       ],
-      "healthyBenchWeeks": 117,
+      "healthyBenchWeeks": 118,
       "healthyBenchAdjustments": [
         {
           "date": "2016-11-20",
@@ -32734,15 +32757,15 @@
       "depthRank": 3,
       "isStarter": false,
       "projection": "QB3",
-      "epaElo": 1446.3,
+      "epaElo": 1445.8,
       "starts": 0,
       "recentAdjustedEpaPerDropback": null,
       "lastStart": null,
       "lastAppearance": null,
       "status": "Provisional",
       "teamBaselineEpaElo": 1525.8,
-      "preseasonTeamEpaElo": 1472.8,
-      "forecastEloChange": -87.4,
+      "preseasonTeamEpaElo": 1472.5,
+      "forecastEloChange": -87.9,
       "initialization": {
         "type": "draft",
         "draftSeason": 2026,
@@ -32753,7 +32776,7 @@
         "initialEpaElo": 1456.1
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 14,
+      "healthyBenchWeeks": 15,
       "healthyBenchAdjustments": [
         {
           "date": "2026-09-10",
@@ -33076,6 +33099,29 @@
           "benchDecayBudgetElo": 11.2,
           "maxDecayFraction": 0.5,
           "source": "dated depth-chart snapshot"
+        },
+        {
+          "date": "2026-12-25",
+          "season": 2026,
+          "week": 16,
+          "stage": "Week 16 \u00b7 Healthy backup",
+          "type": "bench",
+          "gameId": "2026_16_LA_SEA-backup-00-0041568",
+          "team": "LAR",
+          "opponent": "SEA",
+          "qbElo": 1445.8,
+          "beforeEpaElo": 1446.3,
+          "anchorEpaElo": 1456.1,
+          "targetEpaElo": 1433.7,
+          "listedDepthRank": 3,
+          "rosterStatus": "ACT",
+          "healthyBenchWeeksInSpell": 15,
+          "startsSinceAnchor": 0,
+          "decayFraction": 0.4575,
+          "benchDecayAppliedElo": 10.2,
+          "benchDecayBudgetElo": 11.2,
+          "maxDecayFraction": 0.5,
+          "source": "dated depth-chart snapshot"
         }
       ],
       "injuryWeeksExcluded": 0,
@@ -33231,7 +33277,7 @@
         "initialEpaElo": 1388.6
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 109,
+      "healthyBenchWeeks": 110,
       "healthyBenchAdjustments": [
         {
           "date": "2024-09-08",
@@ -33685,7 +33731,7 @@
         "initialEpaElo": 1413.8
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 30,
+      "healthyBenchWeeks": 31,
       "healthyBenchAdjustments": [],
       "injuryWeeksExcluded": 0,
       "benchInjuryExclusions": []
@@ -34478,7 +34524,7 @@
         "initialEpaElo": 1405.4
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 47,
+      "healthyBenchWeeks": 48,
       "healthyBenchAdjustments": [],
       "injuryWeeksExcluded": 1,
       "benchInjuryExclusions": [
@@ -34516,7 +34562,7 @@
         "initialEpaElo": 1350.1
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 51,
+      "healthyBenchWeeks": 52,
       "healthyBenchAdjustments": [],
       "injuryWeeksExcluded": 2,
       "benchInjuryExclusions": [
@@ -35243,7 +35289,7 @@
         "initialEpaElo": 1334.3
       },
       "offseasonRegressions": [],
-      "healthyBenchWeeks": 87,
+      "healthyBenchWeeks": 88,
       "healthyBenchAdjustments": [],
       "injuryWeeksExcluded": 1,
       "benchInjuryExclusions": [
@@ -96821,7 +96867,7 @@
     "00-0028118": {
       "name": "Tyrod Taylor",
       "currentTeam": "GB",
-      "currentEpaElo": 1449.4,
+      "currentEpaElo": 1448.8,
       "initialization": {
         "type": "draft",
         "draftSeason": 2011,
@@ -98416,6 +98462,29 @@
           "startsSinceAnchor": 0,
           "decayFraction": 0.3869,
           "benchDecayAppliedElo": 9.5,
+          "benchDecayBudgetElo": 12.3,
+          "maxDecayFraction": 0.5,
+          "source": "dated depth-chart snapshot"
+        },
+        {
+          "date": "2026-12-25",
+          "season": 2026,
+          "week": 16,
+          "stage": "Week 16 \u00b7 Healthy backup",
+          "type": "bench",
+          "gameId": "2026_16_GB_CHI-backup-00-0028118",
+          "team": "GB",
+          "opponent": "CHI",
+          "qbElo": 1448.8,
+          "beforeEpaElo": 1449.4,
+          "anchorEpaElo": 1458.2,
+          "targetEpaElo": 1433.7,
+          "listedDepthRank": 2,
+          "rosterStatus": "ACT",
+          "healthyBenchWeeksInSpell": 13,
+          "startsSinceAnchor": 0,
+          "decayFraction": 0.4114,
+          "benchDecayAppliedElo": 10.1,
           "benchDecayBudgetElo": 12.3,
           "maxDecayFraction": 0.5,
           "source": "dated depth-chart snapshot"
@@ -101678,6 +101747,29 @@
           "dropbacks": 1,
           "performanceElo": 1900.0,
           "updateRate": 0.0033
+        },
+        {
+          "date": "2026-12-25",
+          "season": 2026,
+          "week": 16,
+          "stage": "Week 16 \u00b7 Healthy backup",
+          "type": "bench",
+          "gameId": "2026_16_GB_CHI-backup-00-0028118",
+          "team": "GB",
+          "opponent": "CHI",
+          "qbElo": 1448.8,
+          "beforeEpaElo": 1449.4,
+          "anchorEpaElo": 1458.2,
+          "targetEpaElo": 1433.7,
+          "listedDepthRank": 2,
+          "rosterStatus": "ACT",
+          "healthyBenchWeeksInSpell": 13,
+          "startsSinceAnchor": 0,
+          "decayFraction": 0.4114,
+          "benchDecayAppliedElo": 10.1,
+          "benchDecayBudgetElo": 12.3,
+          "maxDecayFraction": 0.5,
+          "source": "dated depth-chart snapshot"
         }
       ]
     },
@@ -125123,7 +125215,7 @@
     "00-0041568": {
       "name": "Ty Simpson",
       "currentTeam": "LAR",
-      "currentEpaElo": 1446.3,
+      "currentEpaElo": 1445.8,
       "initialization": {
         "type": "draft",
         "draftSeason": 2026,
@@ -125456,6 +125548,29 @@
           "benchDecayBudgetElo": 11.2,
           "maxDecayFraction": 0.5,
           "source": "dated depth-chart snapshot"
+        },
+        {
+          "date": "2026-12-25",
+          "season": 2026,
+          "week": 16,
+          "stage": "Week 16 \u00b7 Healthy backup",
+          "type": "bench",
+          "gameId": "2026_16_LA_SEA-backup-00-0041568",
+          "team": "LAR",
+          "opponent": "SEA",
+          "qbElo": 1445.8,
+          "beforeEpaElo": 1446.3,
+          "anchorEpaElo": 1456.1,
+          "targetEpaElo": 1433.7,
+          "listedDepthRank": 3,
+          "rosterStatus": "ACT",
+          "healthyBenchWeeksInSpell": 15,
+          "startsSinceAnchor": 0,
+          "decayFraction": 0.4575,
+          "benchDecayAppliedElo": 10.2,
+          "benchDecayBudgetElo": 11.2,
+          "maxDecayFraction": 0.5,
+          "source": "dated depth-chart snapshot"
         }
       ],
       "injuryWeeksExcluded": 0,
@@ -125779,6 +125894,29 @@
           "startsSinceAnchor": 0,
           "decayFraction": 0.4349,
           "benchDecayAppliedElo": 9.7,
+          "benchDecayBudgetElo": 11.2,
+          "maxDecayFraction": 0.5,
+          "source": "dated depth-chart snapshot"
+        },
+        {
+          "date": "2026-12-25",
+          "season": 2026,
+          "week": 16,
+          "stage": "Week 16 \u00b7 Healthy backup",
+          "type": "bench",
+          "gameId": "2026_16_LA_SEA-backup-00-0041568",
+          "team": "LAR",
+          "opponent": "SEA",
+          "qbElo": 1445.8,
+          "beforeEpaElo": 1446.3,
+          "anchorEpaElo": 1456.1,
+          "targetEpaElo": 1433.7,
+          "listedDepthRank": 3,
+          "rosterStatus": "ACT",
+          "healthyBenchWeeksInSpell": 15,
+          "startsSinceAnchor": 0,
+          "decayFraction": 0.4575,
+          "benchDecayAppliedElo": 10.2,
           "benchDecayBudgetElo": 11.2,
           "maxDecayFraction": 0.5,
           "source": "dated depth-chart snapshot"
