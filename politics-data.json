@@ -2,7 +2,7 @@
   "meta": {
     "cycle": 2026,
     "electionDate": "2026-11-03",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "experimental": true,
     "houseBaselineNationalMargin": -2.782,
     "senatePollCoverage": {
@@ -311,7 +311,7 @@
       }
     },
     "houseCandidateCoverage": {
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "districts": 435,
       "finalizedDemocratic": 413,
       "finalizedRepublican": 411,
@@ -398,7 +398,7 @@
       }
     ],
     "senatePollRefresh": {
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "provider": "PollingSource",
       "reviewed": 0,
       "added": 0,
@@ -502,14 +502,14 @@
       ]
     },
     "housePollCoverage": {
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "provider": "PollingSource, VoteHub, and Decision Labs",
       "polls": 176,
       "districts": 83
     },
     "decisionLabsPollRefresh": {
-      "checkedAt": "2026-12-28",
-      "generatedAt": "2026-12-28T22:40:49.488Z",
+      "checkedAt": "2026-12-29",
+      "generatedAt": "2026-12-29T07:22:39.005Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
