@@ -2,7 +2,7 @@
   "meta": {
     "cycle": 2026,
     "electionDate": "2026-11-03",
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "experimental": true,
     "houseBaselineNationalMargin": -2.782,
     "senatePollCoverage": {
@@ -311,7 +311,7 @@
       }
     },
     "houseCandidateCoverage": {
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "districts": 435,
       "finalizedDemocratic": 413,
       "finalizedRepublican": 411,
@@ -398,7 +398,7 @@
       }
     ],
     "senatePollRefresh": {
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "provider": "PollingSource",
       "reviewed": 0,
       "added": 0,
@@ -502,14 +502,14 @@
       ]
     },
     "housePollCoverage": {
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "provider": "PollingSource, VoteHub, and Decision Labs",
       "polls": 176,
       "districts": 83
     },
     "decisionLabsPollRefresh": {
-      "checkedAt": "2027-01-01",
-      "generatedAt": "2027-01-01T20:00:52.998Z",
+      "checkedAt": "2027-01-02",
+      "generatedAt": "2027-01-02T06:44:03.501Z",
       "provider": "Decision Labs",
       "reviewed": 167,
       "added": 0,
@@ -18523,9 +18523,9 @@
       "baselineMargin": -56.95,
       "demVotes2024": 70929,
       "repVotes2024": 258619,
-      "incumbentName": "Barry Moore",
-      "incumbentCurrentParty": "R",
-      "incumbentStatus": "Incumbent retired to run for U.S. Senate . [ 36 ] Republican hold.",
+      "incumbentName": null,
+      "incumbentCurrentParty": null,
+      "incumbentStatus": "New member elected. Republican gain.",
       "incumbentRunning": false,
       "incumbencyEligible": false,
       "openSeat": false,
